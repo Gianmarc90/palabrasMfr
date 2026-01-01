@@ -1,0 +1,68 @@
+/* --- ESTILOS GENERALES --- */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    overflow: hidden;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    touch-action: none;
+}
+
+canvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* --- CAPA UI --- */
+#ui-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Texto Año Nuevo */
+.new-year-content {
+    text-align: center;
+    opacity: 0;
+    transition: opacity 3s ease-in-out;
+}
+
+.ny-title {
+    color: #FFD700;
+    font-family: 'Times New Roman', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    margin: 0;
+}
+
+.ny-year {
+    font-family: 'Times New Roman', serif;
+    font-size: 6rem;
+    font-weight: 900;
+    background: linear-gradient(to bottom, #FFD700, #F7E7CE, #DAA520);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: -10px;
+}
+
+@media (max-width: 600px) {
+    .ny-title {
+        font-size: 1.8rem;
+        letter-spacing: 4px;
+    }
+    .ny-year {
+        font-size: 4rem;
+    }
+}

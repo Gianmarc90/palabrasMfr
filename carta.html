@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para Mia</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="carta.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="intro-screen">
+        <div class="btn-text">Para Mia</div>
+        <button class="btn-open" onclick="empezarExperiencia()">Abrir Carta</button>
+    </div>
+
+    <div class="space" id="space"></div>
+
+    <div class="container">
+        <div class="glass-card" id="carta">
+            <div>
+                <span id="texto"></span><span class="cursor"></span>
+            </div>
+
+            <div class="firma" id="firma-el">
+                Con mucho cariño,<br>Tu Amigo.
+            </div>
+        </div>
+    </div>
+
+    <!-- Lógica -->
+    <script src="carta.js"></script>
+</body>
+</html>

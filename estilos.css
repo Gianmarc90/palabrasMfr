@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #0b0c10;
+    font-family: 'Space Mono', monospace;
+    color: #66fcf1;
+}
+
+canvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.center-gravity {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    text-align: center;
+    pointer-events: none;
+    mix-blend-mode: hard-light;
+}
+
+.orbit-circle {
+    width: 300px;
+    height: 300px;
+    border: 1px dashed rgba(102, 252, 241, 0.3);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: spin 60s linear infinite;
+    box-shadow: 0 0 50px rgba(102, 252, 241, 0.1);
+}
+
+.orbit-circle::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    background: #66fcf1;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #66fcf1;
+}
+
+h1 {
+    font-size: 0.9rem;
+    letter-spacing: 4px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.countdown {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 0 20px rgba(102, 252, 241, 0.5);
+    line-height: 1;
+}
+
+.sub-data {
+    margin-top: 15px;
+    font-size: 0.7rem;
+    color: #45a29e;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.data-point span {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+@keyframes spin {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.blink {
+    animation: blinker 2s linear infinite;
+}
+
+@keyframes blinker {
+    50% { opacity: 0.5; }
+}
+
+@media (max-width: 600px) {
+    .orbit-circle {
+        width: 220px;
+        height: 220px;
+    }
+
+    .countdown {
+        font-size: 2.5rem;
+    }
+}
